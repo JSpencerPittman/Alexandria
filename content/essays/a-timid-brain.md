@@ -55,3 +55,4 @@ My brain's infrastructure is poorly developed thanks to Autism. As a consequence
 
 I enjoy this sort of dissassociation, as I believe seeing oneself as a unity of different but intertwnied beings allows one to generate a certain respect and empathy for them and in turn oneself. It allows one to work in concert with himself instead of against. Now that me and Timid are better acquanted, I hope that we can understand each other's needs and react accordingly.
 
+TODO: LINK to pre-existing page
