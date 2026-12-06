@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "New Article",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": [
+                "-m",
+                "alexandria",
+                "new",
+                "${input:articleName}"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "Serve",
+            "type": "shell",
+            "command": "${command:python.interpreterPath} -m alexandria build; ${command:python.interpreterPath} -m alexandria serve",
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "articleName",
+            "description": "Article name:",
+            "type": "promptString"
+        },
+    ],
+}
