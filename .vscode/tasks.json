@@ -4,7 +4,10 @@
         {
             "label": "New Article",
             "type": "shell",
-            "command": "${command:python.interpreterPath}",
+            "command": "${workspaceFolder}/.venv/bin/python",
+            "windows": {
+                "command": "${workspaceFolder}/.venv/Scripts/python.exe"
+            },
             "args": [
                 "-m",
                 "alexandria",
@@ -16,7 +19,10 @@
         {
             "label": "Serve",
             "type": "shell",
-            "command": "${command:python.interpreterPath} -m alexandria build; ${command:python.interpreterPath} -m alexandria serve",
+            "command": "${workspaceFolder}/.venv/bin/python -m alexandria build; ${workspaceFolder}/.venv/bin/python -m alexandria serve",
+            "windows": {
+                "command": "${workspaceFolder}/.venv/Scripts/python.exe -m alexandria build; ${workspaceFolder}/.venv/Scripts/python.exe -m alexandria serve"
+            },
             "problemMatcher": []
         }
     ],
